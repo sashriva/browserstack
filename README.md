@@ -1,2 +1,2 @@
 # browserstack
-QA Automation
+Test Automation of testathon.live
